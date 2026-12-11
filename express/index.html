@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Navigation Guide | LVR Flote</title>
+  <meta name="description" content="Explore six illustrative navigation aids on a fictional Baltic coastline.">
+  <link rel="icon" href="anchor.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="guide.js"></script>
+</head>
+<body id="overview">
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#overview"><img src="logo.png" width="130" height="37" alt="LVR Flote"></a>
+      <a class="home" href="#overview">Overview</a>
+      <a class="browse" href="#directory">Directory</a>
+      <button id="saved" aria-pressed="false">Saved <span id="savedCount">0</span></button>
+      <button id="theme" aria-label="Night mode" title="Night mode" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13A9 9 0 0 1 11 3.1a9 9 0 1 0 9.9 9.9Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg></button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="intro">
+        <p class="kicker">Baltic coast</p>
+        <h1 id="headline">Navigation guide</h1>
+        <p>Explore six navigation aids and discover how lighthouses, buoys and beacons differ.</p>
+        <a class="action browse" href="#directory">Explore directory</a>
+      </div>
+      <div class="coast" aria-hidden="true"></div>
+    </section>
+    <section id="directory" aria-labelledby="heading">
+      <div class="controls">
+        <h2 id="heading">Asset directory</h2>
+        <label class="search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg><span class="sr">Search the directory</span>
+          <input type="search" id="search" placeholder="Search by name or NTL" autocomplete="off">
+        </label>
+      </div>
+      <div class="filters" role="group" aria-label="Asset type">
+        <button data-type="All" aria-pressed="true">All assets</button>
+        <button data-type="Lighthouse" aria-pressed="false">Lighthouses</button>
+        <button data-type="Buoy" aria-pressed="false">Buoys</button>
+        <button data-type="Beacon" aria-pressed="false">Beacons</button>
+        <span id="count" aria-live="polite">6 assets</span>
+      </div>
+      <ul class="grid">
+        <li data-ntl="101" data-type="Lighthouse" data-setting="Rocky headland" data-mark="Red and white tower">
+          <div class="art"><img src="assets/101.svg" alt="Red and white tower" width="360" height="168"></div>
+          <div class="info">
+            <div class="meta"><span>Lighthouse</span> NTL 101</div>
+            <h3>North Lighthouse</h3>
+            <p>A striped tower on a rocky headland.</p>
+            <button class="details" aria-label="View North Lighthouse">View details</button>
+            <button class="bookmark" aria-label="Save North Lighthouse" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-4.5L5 21Z"/></svg></button>
+          </div>
+          <p hidden class="description">A lighthouse provides a visible reference along the coast. At this fictional station, a red band makes the tower easy to distinguish against the pale sky.</p>
+        </li>
+        <li data-ntl="312" data-type="Buoy" data-setting="Outer harbour" data-mark="Red floating body">
+          <div class="art"><img src="assets/312.svg" alt="Red floating body" width="360" height="168"></div>
+          <div class="info">
+            <div class="meta"><span>Buoy</span> NTL 312</div>
+            <h3>West Buoy</h3>
+            <p>A floating mark in the outer harbour.</p>
+            <button class="details" aria-label="View West Buoy">View details</button>
+            <button class="bookmark" aria-label="Save West Buoy" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-4.5L5 21Z"/></svg></button>
+          </div>
+          <p hidden class="description">A buoy floats on the surface and moves with the water. A mooring keeps this example near its assigned position. Its shape and colour distinguish it from the surrounding waves.</p>
+        </li>
+        <li data-ntl="407" data-type="Beacon" data-setting="Harbour pier" data-mark="Green steel column">
+          <div class="art"><img src="assets/407.svg" alt="Green steel column" width="360" height="168"></div>
+          <div class="info">
+            <div class="meta"><span>Beacon</span> NTL 407</div>
+            <h3>Harbour Beacon</h3>
+            <p>A fixed light at the end of the pier.</p>
+            <button class="details" aria-label="View Harbour Beacon">View details</button>
+            <button class="bookmark" aria-label="Save Harbour Beacon" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-4.5L5 21Z"/></svg></button>
+          </div>
+          <p hidden class="description">A beacon is a fixed navigation mark. This example stands on the pier, where the green structure is visible by day and the lantern can be seen at night.</p>
+        </li>
+        <li data-ntl="108" data-type="Lighthouse" data-setting="Coastal dunes" data-mark="White tower and dark roof">
+          <div class="art"><img src="assets/108.svg" alt="White tower and dark roof" width="360" height="168"></div>
+          <div class="info">
+            <div class="meta"><span>Lighthouse</span> NTL 108</div>
+            <h3>Dune Lighthouse</h3>
+            <p>A pale tower above the coastal dunes.</p>
+            <button class="details" aria-label="View Dune Lighthouse">View details</button>
+            <button class="bookmark" aria-label="Save Dune Lighthouse" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-4.5L5 21Z"/></svg></button>
+          </div>
+          <p hidden class="description">The tower rises above a low, sandy coastline. Its dark lantern room contrasts with the white walls and makes the silhouette recognisable from a distance.</p>
+        </li>
+        <li data-ntl="320" data-type="Buoy" data-setting="Harbour entrance" data-mark="Green floating body">
+          <div class="art"><img src="assets/320.svg" alt="Green floating body" width="360" height="168"></div>
+          <div class="info">
+            <div class="meta"><span>Buoy</span> NTL 320</div>
+            <h3>East Buoy</h3>
+            <p>A green buoy near the harbour entrance.</p>
+            <button class="details" aria-label="View East Buoy">View details</button>
+            <button class="bookmark" aria-label="Save East Buoy" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-4.5L5 21Z"/></svg></button>
+          </div>
+          <p hidden class="description">This example has a tapered green body. Unlike a fixed tower, it can tilt and rise with passing waves while its mooring keeps it in the same general area.</p>
+        </li>
+        <li data-ntl="508" data-type="Beacon" data-setting="South breakwater" data-mark="Red steel column">
+          <div class="art"><img src="assets/508.svg" alt="Red steel column" width="360" height="168"></div>
+          <div class="info">
+            <div class="meta"><span>Beacon</span> NTL 508</div>
+            <h3>South Beacon</h3>
+            <p>A red beacon on a stone breakwater.</p>
+            <button class="details" aria-label="View South Beacon">View details</button>
+            <button class="bookmark" aria-label="Save South Beacon" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-4.5L5 21Z"/></svg></button>
+          </div>
+          <p hidden class="description">The beacon stands on a low stone foundation. The contrasting structure helps observers pick out the end of the breakwater against the open water.</p>
+        </li>
+      </ul>
+      <div hidden id="empty"><h3>No matching assets</h3><p></p><button class="action">Show all assets</button></div>
+    </section>
+  </main>
+  <footer class="wrap">Educational demonstration. All locations and NTL numbers are fictional. Do not use for navigation.</footer>
+  <dialog aria-labelledby="assetTitle">
+    <button class="close" aria-label="Close details"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+    <div class="art"></div>
+    <div class="panel">
+      <div class="meta"></div>
+      <h2 id="assetTitle"></h2>
+      <p class="text"></p>
+      <dl><dt>Location</dt><dd></dd><dt>Appearance</dt><dd></dd></dl>
+      <button class="action" id="saveDetail">Save asset</button>
+    </div>
+  </dialog>
+  <p class="sr" id="message" role="status"></p>
+</body>
+</html>
